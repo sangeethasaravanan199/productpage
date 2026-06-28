@@ -43,13 +43,25 @@
 
 
  <!-- Navbar Start -->
-<div class="container-fluid fixed-top bg-white shadow-sm">
+<div class="container-fluid fixed-top " style="background: url('img/headerbg.jpeg'); background-size: cover; background-position: center;">
   <div class="container px-0">
     <!-- Logo and Heading -->
-    <div class="d-flex align-items-center gap-3 py-3">
-      <img src="img/logoww.jpg" alt="WestWynad Logo" style="height: 100px; width: 150px;" />
-      <h1 class="mb-0" style="font-size: 3rem; color: #93725b;">WestWynad-Spices</h1>
+   <div class="d-flex align-items-center gap-3 py-3">
+  <!-- Logo & Caption -->
+  <div class="text-center">
+    <img src="img/logoww.jpg" alt="WestWynad Logo" style="height: 100px; width: 150px;" />
+    <!-- Text below logo image -->
+    <div>
+      <p class="mb-0" style="color: #93725b; font-weight: 500;">West Wynad Spices</p>
+      <p class="mb-0" style="color: #60a031; font-size: 0.9rem;">100% Organic</p>
     </div>
+  </div>
+
+  <!-- Brand Heading -->
+  <div>
+    <h1 class="mb-0" style="font-size: 3rem; color: #93725b;">WestWynad Spices</h1>
+  </div>
+</div>
 
     <!-- Menu Bar with Background -->
     <div class="menu-bar-wrapper py-2 px-3 rounded">
@@ -86,11 +98,15 @@
       </nav>
     </div>
   </div>
+  
+<!-- Wrapper to control width -->
+
+      <br>
 
   <!-- Offcanvas Mobile Menu -->
   <div class="offcanvas offcanvas-start d-lg-none" tabindex="-1" id="mobileNav">
     <div class="offcanvas-header">
-      <h5 class="offcanvas-title text-primary">WestWynad-Spices</h5>
+      <h5 class="offcanvas-title text-primary">WestWynad Spices</h5>
       <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
     </div>
     <div class="offcanvas-body">
@@ -103,97 +119,12 @@
     </div>
   </div>
 </div>
-<!-- Navbar End -->
+ <br><br>
 <br>
 <br>
 
-
-        <!-- Modal Search Start -->
-        <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-            <div class="modal-dialog modal-fullscreen">
-                <div class="modal-content rounded-0">
-                    <div class="modal-header">
-                        <h5 class="modal-title" id="exampleModalLabel">Search by keyword</h5>
-                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                    </div>
-                    <div class="modal-body d-flex align-items-center">
-                        <div class="input-group w-75 mx-auto d-flex">
-                            <input type="search" class="form-control p-3" placeholder="keywords" aria-describedby="search-icon-1">
-                            <span id="search-icon-1" class="input-group-text p-3"><i class="fa fa-search"></i></span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- Modal Search End -->
-
-
-        <!-- Single Page Header start -->
-        <div class="container-fluid page-header py-5">
-            <h1 class="text-center text-white display-6">Contact</h1>
-            <ol class="breadcrumb justify-content-center mb-0">
-                <li class="breadcrumb-item"><a href="#">Home</a></li>
-                <li class="breadcrumb-item"><a href="#">Pages</a></li>
-                <li class="breadcrumb-item active text-white">Contact</li>
-            </ol>
-        </div>
-        <!-- Single Page Header End -->
-
-
-        <!-- Contact Start -->
-        <!-- <div class="container-fluid contact py-5">
-            <div class="container py-5">
-                <div class="p-5 bg-light rounded">
-                    <div class="row g-4">
-                        <div class="col-12">
-                            <div class="text-center mx-auto" style="max-width: 700px;">
-                                <h1 class="text-primary">Get in touch</h1>
-                                <p class="mb-4">The contact form is currently inactive. Get a functional and working contact form with Ajax & PHP in a few minutes. Just copy and paste the files, add a little code and you're done. <a href="https://htmlcodex.com/contact-form">Download Now</a>.</p>
-                            </div>
-                        </div>
-                        <div class="col-lg-12">
-                            <div class="h-100 rounded">
-                                <iframe class="rounded w-100" 
-                                style="height: 400px;" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d387191.33750346623!2d-73.97968099999999!3d40.6974881!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sbd!4v1694259649153!5m2!1sen!2sbd" 
-                                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                            </div>
-                        </div>
-                        <div class="col-lg-7">
-                            <form action="" class="">
-                                <input type="text" class="w-100 form-control border-0 py-3 mb-4" placeholder="Your Name">
-                                <input type="email" class="w-100 form-control border-0 py-3 mb-4" placeholder="Enter Your Email">
-                                <textarea class="w-100 form-control border-0 mb-4" rows="5" cols="10" placeholder="Your Message"></textarea>
-                                <button class="w-100 btn form-control border-secondary py-3 bg-white text-primary " type="submit">Submit</button>
-                            </form>
-                        </div>
-                        <div class="col-lg-5">
-                            <div class="d-flex p-4 rounded mb-4 bg-white">
-                                <i class="fas fa-map-marker-alt fa-2x text-primary me-4"></i>
-                                <div>
-                                    <h4>Address</h4>
-                                    <p class="mb-2">WestWynad-Species, Noolpuzha (PO), Nagaranchal, Sulthan Bathery, Wayanad, Kerala - 673592</p>
-                                </div>
-                            </div>
-                            <div class="d-flex p-4 rounded mb-4 bg-white">
-                                <i class="fas fa-envelope fa-2x text-primary me-4"></i>
-                                <div>
-                                    <h4>Mail Us</h4>
-                                    <p class="mb-2">westwynad@gmail.com</p>
-                                </div>
-                            </div>
-                            <div class="d-flex p-4 rounded bg-white">
-                                <i class="fa fa-phone-alt fa-2x text-primary me-4"></i>
-                                <div>
-                                    <h4>Phone Number</h4>
-                                    <p class="mb-2">+91 9342851102</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div> -->
-
+<br><br>
+<br><br><br>
 <!-- Contact Section -->
 <section class="contact-section">
   <div class="contact-overlay"></div>
@@ -201,36 +132,43 @@
     <div class="row g-4 align-items-stretch">
       
       <!-- Contact Info Card -->
-      <div class="col-lg-5">
-        <div class="contact-card h-100 p-4 shadow-lg rounded-4 bg-white">
-          <h2 class="section-title">Contact Us</h2>
-          <p class="mb-4 text-muted">West Wyanad Species brings you the finest native spices and plants directly from Kerala’s heartland. Reach out to us anytime—we're happy to assist you!</p>
-          
-          <div class="contact-info d-flex mb-4">
-            <i class="fas fa-map-marker-alt contact-icon"></i>
-            <div>
-              <h5 class="contact-title">Address</h5>
-              <p>WestWynad-Species, Noolpuzha (PO), Nagaranchal, Sulthan Bathery, Wayanad, Kerala - 673592</p>
-            </div>
-          </div>
+<div class="col-lg-5">
+  <div class="contact-card h-100 p-4 shadow-lg rounded-4 bg-white">
+    <h2 class="section-title">CONTACT US</h2>
+    <p class="mb-4 text-muted">
+      West Wyanad Species brings you the finest native spices and plants directly from Kerala’s heartland.
+      Reach out to us anytime—we're happy to assist you!
+    </p>
 
-          <div class="contact-info d-flex mb-4">
-            <i class="fas fa-envelope contact-icon"></i>
-            <div>
-              <h5 class="contact-title">Email</h5>
-              <p>westwynad@gmail.com</p>
-            </div>
-          </div>
-
-          <div class="contact-info d-flex">
-            <i class="fas fa-phone-alt contact-icon"></i>
-            <div>
-              <h5 class="contact-title">Phone</h5>
-              <p>+91 93428 51102</p>
-            </div>
-          </div>
-        </div>
+    <!-- Address -->
+    <div class="contact-info d-flex mb-4">
+      <i class="fas fa-map-marker-alt contact-icon"></i>
+      <div>
+        <h5 class="contact-title">Address</h5>
+        <p>WestWynad-Species, Noolpuzha (PO), Nagaranchal, Sulthan Bathery, Wayanad, Kerala - 673592</p>
       </div>
+    </div>
+
+    <!-- Email -->
+    <div class="contact-info d-flex mb-4">
+      <i class="fas fa-envelope contact-icon"></i>
+      <div>
+        <h5 class="contact-title">Email</h5>
+        <p>westwynad@gmail.com</p>
+      </div>
+    </div>
+
+    <!-- Phone -->
+    <div class="contact-info d-flex">
+      <i class="fas fa-phone-alt contact-icon"></i>
+      <div>
+        <h5 class="contact-title">Phone</h5>
+        <p>+91 93428 51102</p>
+      </div>
+    </div>
+  </div>
+</div>
+
 
       <!-- Google Map -->
       <div class="col-lg-7">
@@ -248,54 +186,17 @@
        <!-- Contact End -->
 
 
-      <!-- Footer Start -->
-<footer>
-    <div class="footer-container">
-      
-      <!-- Logo & Description -->
-      <div class="footer-column">
-        <img src="img/logoww.jpg" alt="Logo" class="footer-logo">
-        <p>
-          At West Wyanad Spices, we believe in crafting the finest products with the richest flavors.
-          We are passionate about bringing the authentic taste of Kerala to your kitchen.
-        </p>
-        <div class="social-icons">
-          
-          <a href="#"><i class="fab fa-facebook-f"></i></a>
-          <a href="#"><i class="fab fa-youtube"></i></a>
-          <a href="#"><i class="fab fa-linkedin-in"></i></a>
-            <a href="#"><i class="fab fa-instagram"></i></a>
-        </div>
-      </div>
-
-      <!-- Address -->
-      <div class="footer-column">
-        <h3>Address</h3>
-        <p><i class="fas fa-map-marker-alt"></i> WestWynad_Spices, Noolpuzha (PO), Nagaranchal, Sulthan Bathery, Wayanad, Kerala - 673592</p>
-        <p><i class="fas fa-phone"></i> +91 93428 51102</p>
-        <p><i class="fas fa-envelope"></i> westwynad@gmail.com</p>
-      </div>
-
-      <!-- Open Hours -->
-      <div class="footer-column">
-        <h3>Open Hours</h3>
-        <p><i class="fas fa-clock"></i> Monday – Friday<br>8.00 AM – 8.00 PM</p>
-        <p><i class="fas fa-clock"></i> Saturday – Sunday<br>2.00 PM – 8.00 PM</p>
-      </div>
-
-      <!-- Quick Links -->
-      <div class="footer-column">
-        <h3>Quick Links</h3>
-        <p><a href="#"><i class="fas fa-angle-right"></i> About Us</a></p>
-        <p><a href="#"><i class="fas fa-angle-right"></i> Contact Us</a></p>
-        <p><a href="#"><i class="fas fa-angle-right"></i> Products</a></p>
-      </div>
+      <section class="contact-section">
+  <div class="text-center">
+    <h1>Follow Us on...</h1>
+    <div class="contact-social-links">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
     </div>
-
-  <!-- Bottom Footer -->
-  
-</footer>
-    <!-- Footer End -->
+  </div>
+</section>
 
     <!-- Copyright Start -->
     <div class="container-fluid copyright bg-dark py-4">
@@ -313,7 +214,7 @@
             <!--/*** This template is free as long as you keep the below author’s credit link/attribution link/backlink. ***/-->
             <!--/*** If you'd like to use the template without the below author’s credit link/attribution link/backlink, ***/-->
             <!--/*** you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". ***/-->
-            Designed By
+            Powered By
             <a class="border-bottom" href="https://ittoall.com/">IT TO All</a>
             <!-- Distributed By
             <a class="border-bottom" href="https://themewagon.com"
